@@ -160,22 +160,55 @@
                     android:gravity="center"
                     android:padding="8dp"
                     android:text="@string/widget_list"
-                    android:textColor="@color/selector_enable_button" />
+                    android:textColor="@color/selector_enable_button"
+                    android:visibility="gone"
+                    />
 
                 <Button
                     android:id="@+id/testing_tool_button"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:elevation="10dp"
-                    android:foreground="?selectableItemBackground"
                     android:layout_marginLeft="8dp"
                     android:layout_marginTop="8dp"
                     android:layout_marginRight="8dp"
                     android:background="@color/white"
+                    android:elevation="10dp"
                     android:enabled="true"
+                    android:foreground="?selectableItemBackground"
                     android:gravity="center"
                     android:padding="8dp"
                     android:text="@string/testing_tools"
+                    android:textColor="@color/selector_enable_button" />
+                <Button
+                    android:id="@+id/waypoint_button"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="8dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginRight="8dp"
+                    android:background="@color/white"
+                    android:elevation="10dp"
+                    android:enabled="true"
+                    android:foreground="?selectableItemBackground"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="Waypoint 航點功能"
+                    android:textColor="@color/selector_enable_button" />
+
+                <Button
+                    android:id="@+id/hover_button"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="8dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginRight="8dp"
+                    android:background="@color/white"
+                    android:elevation="10dp"
+                    android:enabled="true"
+                    android:foreground="?selectableItemBackground"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:text="懸停旋轉控制"
                     android:textColor="@color/selector_enable_button" />
             </LinearLayout>
         </ScrollView>
@@ -228,7 +261,9 @@
         android:paddingBottom="16dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="@+id/msg_panel"
-        app:layout_constraintStart_toStartOf="@+id/msg_panel">
+        app:layout_constraintStart_toStartOf="@+id/msg_panel"
+        android:visibility="gone"
+        >
 
         <ImageView
             android:id="@+id/icon_sdk_forum"
